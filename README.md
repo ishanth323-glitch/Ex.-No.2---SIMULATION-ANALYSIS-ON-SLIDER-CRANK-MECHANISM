@@ -45,6 +45,9 @@
 
 ## Output
 
+<img width="910" height="632" alt="Screenshot 2026-12-02 155716" src="https://github.com/user-attachments/assets/07fbfab3-28ce-449c-a003-72f60061a43a" />
+<img width="803" height="332" alt="Screenshot 2026-12-02 155733" src="https://github.com/user-attachments/assets/cb750f65-846b-4188-8270-924b95dbc0c5" />
+
 
 ### Name:
 ### Register Number: 
