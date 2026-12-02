@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 
+## DATE:2/12/2026
 
 ## AIM:
 ###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
@@ -34,8 +34,8 @@
 <img width="803" height="332" alt="Screenshot 2026-12-02 155733" src="https://github.com/user-attachments/assets/cb750f65-846b-4188-8270-924b95dbc0c5" />
 
 
-### Name:
-### Register Number: 
+### Name:ISHANTH PRIYAN R V
+### Register Number:26018959 
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
